@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+     background-image: url("Jaisingh_image.jpeg");
+    background-size: cover;      /* image full screen cover kare */
+    background-repeat: no-repeat;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+section {
+    padding: 20px;
+}
+
+.projects {
+    background-color: #fff;
+}
+
+.project-card {
+    background: #ecf0f1;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.project-card a {
+    text-decoration: none;
+    color: white;
+    background: #2980b9;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+}

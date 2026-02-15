@@ -1,0 +1,21 @@
+body {
+    background-color: rgb(217, 224, 224);
+}
+.name {
+color: rgb(229, 39, 80);
+
+
+}
+.About {
+    color: rgb(62, 31, 199);
+}
+
+.motivation {
+    color: coral;
+}
+.center {
+    color: rgba(13, 49, 237, 0.882);
+}
+.action {
+    color: rgba(208, 17, 61, 0.755);
+}

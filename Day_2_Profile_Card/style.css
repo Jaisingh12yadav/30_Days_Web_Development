@@ -1,0 +1,40 @@
+body {
+    /* background: linear-gradient(135deg, #667eea, #764ba2); */
+    
+    background: linear-gradient(to right, #8360c3, #2ebf91);
+} 
+.right {
+    padding-bottom: 200px;
+     font-size: 50px;
+}
+
+
+.name {
+    font-size: 120px;
+    color: rgb(102, 79, 51);
+}
+
+.phone {
+    color: hwb(314 69% 19%);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.phone:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    font-size: 20px;
+}
+.mark {
+    font-size: 30px;
+}
+
+.motive {
+    color: bisque;
+}
+
+.web {
+    color: #c90a73;
+}
